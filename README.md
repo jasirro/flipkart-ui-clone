@@ -1,16 +1,24 @@
-# flutter_application_1
+# Flipkart UI Clone
 
-A new Flutter project.
+A feature-rich Flipkart UI clone built with Flutter.
 
-## Getting Started
+## ✨ Features
+- **Home Screen**: Dynamic banner carousel, category listings, and deals of the day.
+- **Categories**: Browse all product categories in a structured grid.
+- **Cart**: Manage items, delivery addresses, and view detailed price breakdowns.
+- **Account**: User profile management with order history, address saving, and settings.
+- **Notifications**: Stay updated with the latest offers and app alerts.
 
-This project is a starting point for a Flutter application.
+## 🛠️ Tech Stack
+- **Framework**: Flutter
+- **Language**: Dart
+- **State Management**: StatefulWidget / setState
+- **Architecture**: Organized into `screens`, `widgets`, `models`, and `utils`.
 
-A few resources to get you started if this is your first Flutter project:
+## 🏗️ Getting Started
+1. Clone the repository: `git clone https://github.com/jasirro/flipkart-ui-clone.git`
+2. Install dependencies: `flutter pub get`
+3. Run the app: `flutter run`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+*Built with ❤️ by Jasir*
